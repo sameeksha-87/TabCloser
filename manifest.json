@@ -1,0 +1,18 @@
+{
+    "manifest_version":3,
+    "name":"Tab closer",
+    "version":"1.0",
+    "description":"Automatically closes the current tab after a set time.",
+    "permissions":["storage","tabs","alarms","notifications"],
+    "action":{
+        "default_popup":"popup.html",
+        "default_icon":"icon.png"
+    },
+    "background":{
+        "service_worker":"background.js"
+    },
+    "icons":{
+        "128":"icon.png"
+    }
+    
+}
